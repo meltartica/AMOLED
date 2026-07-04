@@ -1,0 +1,15 @@
+{
+    "extensionName": {
+      "message": "AMOLED",
+      "description": "Name of the extension."
+    },
+    "extensionDescription": {
+      "message": "Pure black Firefox theme.",
+      "description": "Description of the extension."
+    },
+    "extensionAuthor": {
+        "message": "Meltartica",
+        "description": "Author of this theme."
+      }
+
+  }
